@@ -1,0 +1,40 @@
+{
+  "systems": {
+    "carving-index": {
+      "near-black": "#100e0c",
+      "bone": "#e7e1d6",
+      "antique-gold": "#b08d57",
+      "dried-blood": "#8c3b34",
+      "iron": "#2a2622"
+    },
+    "loop": {
+      "background": "#14120e",
+      "ink": "#f3efe6",
+      "brass": "#e0a04a"
+    },
+    "open-door": {
+      "bone": "#f3eee6",
+      "ink": "#1c1915",
+      "sage": "#1e4d42",
+      "clay": "#8c4632"
+    },
+    "nightshift-desk": {
+      "ink": "#141210",
+      "bone": "#e8e2d6",
+      "silver": "#a39e94",
+      "brass": "#c4a574"
+    },
+    "display-playback-tuner": {
+      "near-black": "#0e0c0a",
+      "bone": "#e8e2d4",
+      "brass": "#c4a36a"
+    }
+  },
+  "constraints": [
+    "no neon",
+    "no emoji",
+    "no people or faces",
+    "no sci-fi HUD glow",
+    "serif wordmark where applicable"
+  ]
+}
